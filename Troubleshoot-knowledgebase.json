@@ -1,0 +1,22 @@
+{
+    "slow_internet": {
+        "symptom": "My internet is very slow.",
+        "solution": "Try restarting your router and checking your connection settings."
+    },
+    "app_crashing": {
+        "symptom": "The app keeps crashing on startup.",
+        "solution": "Update the app to the latest version and restart your device."
+    },
+    "app_slow": {
+      "symptom": "The app response is slow and it takes long time",
+      "solution": "Clear cache and check the internet speed"
+    },
+    "battery_issue": {
+      "symptom": "The battery drains faster",
+      "solution": "Check the battery health and check the apps running in background and restart the device"
+    },
+    "camera_not_responding": {
+      "symptom": "While open the camera it shows black screen",
+      "solution": "Check the camera firmware and check the camera application and restart the devide"
+    }
+}
